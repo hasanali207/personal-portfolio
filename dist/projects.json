@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "category": "WordPress",
+    "thumbnail": "https://i.ibb.co/gLDWXnrV/truckinlink-small-1.png",
+    "thumbnail2": "https://i.ibb.co/zWzgwFg4/truckinlink-large-1.png",
+    "title": "Truck in link",
+    "description": "✅ 6 Page Responsive Website + Contact Form + Tracking System + Fast Speed",
+    "liveLink": "https://truckinlink.com",
+    "serverLink": "https://github.com/2024",
+    "githubLink": "https://github.com/hasanali207",
+
+    "technologies": [
+      { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+      { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+      {
+        "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+        "title": "TAILWINDCSS"
+      },
+      {
+        "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+        "title": "JAVASCRIPT"
+      },
+      { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" },
+      { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+      {
+        "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+        "title": "EXPRESSJS"
+      },
+      { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+      {
+        "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+        "title": "FIREBASE"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Apps",
+    "thumbnail": "https://i.ibb.co/KxwDLjWL/hdcrop.png",
+    "thumbnail2": "https://i.ibb.co.com/09fP27D/screencapture-timetravelerslogistics-2024-11-08-20-28-28.png",
+    "title": "Deloitte Project",
+    "description": "✅ Modern UI/UX Design + Fully Mobile Responsive + SEO Optimized + Fast Loading",
+    "liveLink": "https://github.com/ProgrammingHero1",
+    "githubLink": "https://github.com/hasanali207",
+    "serverLink": "https://github.com/2024",
+    "technologies": [
+      { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+      { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+      {
+        "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+        "title": "TAILWINDCSS"
+      },
+      {
+        "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+        "title": "JAVASCRIPT"
+      },
+      { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" },
+      { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+      {
+        "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+        "title": "EXPRESSJS"
+      },
+      { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+      {
+        "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+        "title": "FIREBASE"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "React",
+    "title": "Business Growth",
+    "description": "✅ Dashboard System + Role-based Access (Admin/User) + Secure Login & Registration",
+    "thumbnail": "https://i.ibb.co/FLc5MYNH/valuelinkcargo-com-HD-Device-1.png",
+    "thumbnail2": "https://i.ibb.co.com/kx8KR5X/screencapture-hasanali207-portfolio-web-app-2024-10-31-14-02-41.png",
+    "liveLink": "https://github.com/ProgrammingHero1",
+    "clientLink": "https://github.com/hasanali207",
+    "serverLink": "https://github.com/2024",
+    "technologies": [
+      { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+      { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+      {
+        "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+        "title": "TAILWINDCSS"
+      },
+      {
+        "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+        "title": "JAVASCRIPT"
+      },
+      { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" },
+      { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+      {
+        "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+        "title": "EXPRESSJS"
+      },
+      { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+      {
+        "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+        "title": "FIREBASE"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "WordPress",
+    "title": "Business Growth",
+    "description": "✅ WordPress CMS + Easy-to-Edit Content + Blog Section + Newsletter Integration",
+    "thumbnail": "https://i.ibb.co/zWTFk98c/ripplebark.png",
+    "thumbnail2": "https://i.ibb.co/h1gxZXGJ/ripplebark-full.png",
+    "liveLink": "https://ripplebark.com/",
+    "clientLink": "",
+    "serverLink": "",
+    "technologies": [
+      { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+      { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+      {
+        "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+        "title": "TAILWINDCSS"
+      },
+      {
+        "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+        "title": "JAVASCRIPT"
+      },
+      { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" },
+      { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+      {
+        "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+        "title": "EXPRESSJS"
+      },
+      { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+      {
+        "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+        "title": "FIREBASE"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Nextjs",
+    "title": "Tutor Link",
+    "description": "✅ Next Js With Dashboard + SSL Commerce Payment + User Management + Smooth UI ",
+    "thumbnail": "https://i.ibb.co/zWTFk98c/ripplebark.png",
+    "thumbnail2": "https://i.ibb.co/h1gxZXGJ/ripplebark-full.png",
+    "liveLink": "https://ripplebark.com/",
+    "clientLink": "",
+    "serverLink": "",
+    "technologies": [
+      { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+      { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+      {
+        "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+        "title": "TAILWINDCSS"
+      },
+      {
+        "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+        "title": "JAVASCRIPT"
+      },
+      { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" },
+      { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+      {
+        "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+        "title": "EXPRESSJS"
+      },
+      { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+      {
+        "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+        "title": "FIREBASE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "category": "WordPress",
+    "thumbnail": "https://i.ibb.co/gLDWXnrV/truckinlink-small-1.png",
+    "thumbnail2": "https://i.ibb.co/zWzgwFg4/truckinlink-large-1.png",
+    "title": "Truck in link",
+    "description": {
+      "title": "Truckinlink Website Project",
+      "general": {
+        "websiteName": "Truckinlink",
+        "platform": "WordPress + Custom Plugins",
+        "purpose": "Logistics booking, contact form, and tracking system"
+      },
+      "features": [
+        "6 Page Responsive Website",
+        "Integrated Contact Form",
+        "Tracking System with order ID",
+        "Optimized for fast speed"
+      ]
+    },
+    "liveLink": "https://truckinlink.com",
+    "serverLink": "https://github.com/2024",
+    "githubLink": "https://github.com/hasanali207",
+    "technicalDetails": {
+      "frontend": [
+        { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+        { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+        {
+          "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+          "title": "TAILWINDCSS"
+        },
+        {
+          "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+          "title": "JAVASCRIPT"
+        }
+      ],
+      "backend": [
+        { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+        {
+          "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+          "title": "EXPRESSJS"
+        }
+      ],
+      "database": [
+        { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+        {
+          "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+          "title": "FIREBASE"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "category": "Apps",
+    "thumbnail": "https://i.ibb.co/KxwDLjWL/hdcrop.png",
+    "thumbnail2": "https://i.ibb.co.com/09fP27D/screencapture-timetravelerslogistics-2024-11-08-20-28-28.png",
+    "title": "Deloitte Project",
+    "description": {
+      "title": "Deloitte Mobile App Project",
+      "general": {
+        "websiteName": "Deloitte App",
+        "platform": "React Native + Node.js",
+        "purpose": "Mobile-first business app with modern UI/UX"
+      },
+      "features": [
+        "Modern UI/UX Design",
+        "Fully Mobile Responsive",
+        "SEO Optimized Pages",
+        "Fast Loading Performance"
+      ]
+    },
+    "liveLink": "https://github.com/ProgrammingHero1",
+    "githubLink": "https://github.com/hasanali207",
+    "serverLink": "https://github.com/2024",
+    "technicalDetails": {
+      "frontend": [
+        { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+        { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+        {
+          "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+          "title": "TAILWINDCSS"
+        },
+        {
+          "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+          "title": "JAVASCRIPT"
+        },
+        { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" }
+      ],
+      "backend": [
+        { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+        {
+          "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+          "title": "EXPRESSJS"
+        }
+      ],
+      "database": [
+        { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+        {
+          "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+          "title": "FIREBASE"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "category": "React",
+    "title": "Business Growth",
+    "description": {
+      "title": "Fivecargo Website Project Overview",
+      "general": {
+        "websiteName": "Fivecargo SDN BHD",
+        "platform": "WordPress + Custom PHP + MySQL",
+        "purpose": "Shipment tracking, booking & payment automation"
+      },
+      "features": [
+        "Shipment Tracking System with timeline",
+        "Multi-step Shipment Form (Shipper, Receiver, Package)",
+        "Google Maps Geolocation API integration",
+        "Razorpay Payment Gateway integration",
+        "Responsive Dashboard for users and admins"
+      ]
+    },
+    "thumbnail": "https://i.ibb.co.com/G4cGPJ5c/Go-Parcel.png",
+    "liveLink": "https://goparcel.it/",
+    "clientLink": "https://github.com/hasanali207",
+    "serverLink": "https://github.com/2024",
+    "technicalDetails": {
+      "frontend": [
+        { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+        { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+        {
+          "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+          "title": "TAILWINDCSS"
+        },
+        {
+          "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+          "title": "JAVASCRIPT"
+        },
+        { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" }
+      ],
+      "backend": [
+        { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+        {
+          "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+          "title": "EXPRESSJS"
+        }
+      ],
+      "database": [
+        { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+        {
+          "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+          "title": "FIREBASE"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "category": "WordPress",
+    "title": "Business Growth",
+    "description": {
+      "title": "Ripplebark WordPress Website",
+      "general": {
+        "websiteName": "Ripplebark",
+        "platform": "WordPress CMS",
+        "purpose": "Easy-to-edit content management and blogging"
+      },
+      "features": [
+        "WordPress CMS with Admin Panel",
+        "Integrated Blog Section",
+        "Newsletter Signup Integration",
+        "SEO Optimized Pages"
+      ]
+    },
+    "thumbnail": "https://i.ibb.co/zWTFk98c/ripplebark.png",
+    "thumbnail2": "https://i.ibb.co/h1gxZXGJ/ripplebark-full.png",
+    "liveLink": "https://ripplebark.com/",
+    "clientLink": "",
+    "serverLink": "",
+    "technicalDetails": {
+      "frontend": [
+        { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+        { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+        {
+          "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+          "title": "TAILWINDCSS"
+        },
+        {
+          "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+          "title": "JAVASCRIPT"
+        }
+      ],
+      "backend": [
+        { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" }
+      ],
+      "database": [
+        { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "category": "Nextjs",
+    "title": "Tutor Link",
+    "description": {
+      "title": "Tutor Link Web App",
+      "general": {
+        "websiteName": "Tutor Link",
+        "platform": "Next.js + Node.js",
+        "purpose": "Tutor-student management and online payments"
+      },
+      "features": [
+        "Next.js based dashboard system",
+        "SSL Commerce Payment Gateway",
+        "User Management System",
+        "Smooth UI & Secure Authentication"
+      ]
+    },
+    "thumbnail": "https://i.ibb.co/zWTFk98c/ripplebark.png",
+    "thumbnail2": "https://i.ibb.co/h1gxZXGJ/ripplebark-full.png",
+    "liveLink": "https://ripplebark.com/",
+    "clientLink": "",
+    "serverLink": "",
+    "technicalDetails": {
+      "frontend": [
+        { "url": "https://i.ibb.co.com/vq4LHqG/HTML.png", "title": "HTML" },
+        { "url": "https://i.ibb.co.com/FB67Gtx/css.png", "title": "CSS" },
+        {
+          "url": "https://i.ibb.co.com/GnNBR01/tailwind.png",
+          "title": "TAILWINDCSS"
+        },
+        {
+          "url": "https://i.ibb.co.com/0CbBfTc/Java-Script.png",
+          "title": "JAVASCRIPT"
+        },
+        { "url": "https://i.ibb.co.com/Mg5fZWh/react.png", "title": "REACT" }
+      ],
+      "backend": [
+        { "url": "https://i.ibb.co.com/3Rz4kx3/node.png", "title": "NODEJS" },
+        {
+          "url": "https://i.ibb.co.com/qN9wSnB/express.png",
+          "title": "EXPRESSJS"
+        }
+      ],
+      "database": [
+        { "url": "https://i.ibb.co.com/2S0F4xB/mongo.png", "title": "MONGODB" },
+        {
+          "url": "https://i.ibb.co.com/R0mv1TV/firebase.png",
+          "title": "FIREBASE"
+        }
+      ]
+    }
+  }
+]
